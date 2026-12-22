@@ -13,7 +13,7 @@
     }
   };
   var MIN_NIGHTS = 2;
-  var MIDWEEK_DISCOUNT = 0.3;
+  var MIDWEEK_DISCOUNT = 0; // 0.3 is 30% off; 0 turns it off
   var MIDWEEK_DAYS = [1, 2, 3, 4]; // nights of Monday to Thursday
 
   var form = document.querySelector('[data-booking]');
@@ -185,7 +185,7 @@
     var nights = Math.round((end - start) / DAY);
     var midweek = 0;
     for (var night = start; night < end; night += DAY) {
-      if (MIDWEEK_DAYS.indexOf(new Date(night).getUTCDay()) !== -1) midweek++;
+      if (MIDWEEK_DISCOUNT && MIDWEEK_DAYS.indexOf(new Date(night).getUTCDay()) !== -1) midweek++;
     }
     var rate = CABINS[place.value][cabin.value].rate;
     var midweekRate = Math.round(rate * (1 - MIDWEEK_DISCOUNT));
@@ -196,7 +196,7 @@
       + formatDate(start) + ' to ' + formatDate(end) + '.';
     var lines = find('[data-lines]');
     lines.textContent = '';
-    if (weekend) addLine(lines, plural(weekend, 'weekend night') + ' at ' + money(rate), weekend * rate);
+    if (weekend) addLine(lines, plural(weekend, MIDWEEK_DISCOUNT ? 'weekend night' : 'night') + ' at ' + money(rate), weekend * rate);
     if (midweek) addLine(lines, plural(midweek, 'midweek night') + ' at ' + money(midweekRate), midweek * midweekRate);
     find('[data-total]').textContent = money(total);
     find('[data-field-nights]').value = nights;
