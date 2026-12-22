@@ -1,0 +1,56 @@
+/* Date request page (/book/) */
+.booking { gap: 28px; }
+.booking__fields { display: grid; gap: 16px; }
+@media (min-width: 861px) {
+  .booking {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 16px clamp(32px, 5vw, 72px);
+    align-items: start;
+  }
+  .booking__fields { grid-column: 1; }
+  .booking__summary { grid-column: 2; grid-row: 1 / span 2; position: sticky; top: 100px; }
+}
+.booking input[type="date"] { min-width: 0; min-height: 3.1em; }
+.booking__hint { margin: 0; font-size: 0.9rem; color: var(--muted); }
+.booking__summary { padding: 28px; background: var(--sand); border-radius: var(--radius); }
+.booking__summary h2 { font-size: 1.8rem; }
+.booking__summary dl { margin: 0; }
+.booking__summary dl div,
+.booking__total {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+.booking__summary dd { margin: 0; white-space: nowrap; }
+.booking__total { align-items: baseline; }
+.booking__total strong { font-family: var(--serif); font-size: 1.7rem; font-weight: 400; white-space: nowrap; }
+
+/* Availability calendar */
+.calendar { padding: 16px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+.calendar__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.calendar__week, .calendar__days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); text-align: center; }
+.calendar__week { font-size: 0.8rem; color: var(--muted); }
+.calendar__days { margin-bottom: 10px; }
+.calendar button {
+  min-width: 0;
+  min-height: 44px;
+  padding: 0;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.calendar__head button { width: 44px; }
+.calendar button:hover:not(:disabled) { background: var(--sand); }
+.calendar button:focus-visible { outline: 2px solid var(--clay); outline-offset: -2px; }
+.calendar button:disabled { color: #a3a598; cursor: default; }
+.calendar button.is-full { text-decoration: line-through; }
+.calendar button.is-between { background: var(--sand); }
+.calendar button.is-chosen, .calendar button.is-chosen:hover { background: var(--forest); color: var(--bone); }
