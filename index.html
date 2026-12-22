@@ -28,7 +28,7 @@
       <li><a href="/#faq">FAQ</a></li>
       <li><a href="/host/">Host your land</a></li>
       <li><a href="/rest/">Tũra Rest</a></li>
-      <li><a href="/#waitlist" class="btn">Book early access</a></li>
+      <li><a href="/book/" class="btn">Request dates</a></li>
     </ul>
   </nav>
 </header>
@@ -43,7 +43,7 @@
       <h1>Designed for real rest.</h1>
       <p>Small cabins on quiet farms, two to four hours from Nairobi. No reception, no wifi, no neighbours in sight. Just two nights to switch off.</p>
       <div class="hero__ctas">
-        <a href="#waitlist" class="btn">Join the waitlist</a>
+        <a href="/book/" class="btn">Request your dates</a>
         <a href="#cabins" class="btn btn--ghost">See the cabins</a>
       </div>
       <div class="hero__meta"><span>Sagana</span><span>Naro Moru</span><span>Opening 2027</span></div>
@@ -84,7 +84,7 @@
               <li>Deck &amp; fire pit</li>
               <li>Hot shower &amp; kitchenette</li>
             </ul>
-            <a href="#waitlist" class="btn btn--dark" data-cabin="Basic">Request the Basic</a>
+            <a href="/book/?cabin=Basic" class="btn btn--dark">Request the Basic</a>
           </div>
         </article>
         <article class="cabin reveal">
@@ -98,7 +98,7 @@
               <li>Private deck &amp; fire pit</li>
               <li>Hot shower &amp; kitchenette</li>
             </ul>
-            <a href="#waitlist" class="btn btn--dark" data-cabin="Premium">Request the Premium</a>
+            <a href="/book/?cabin=Premium" class="btn btn--dark">Request the Premium</a>
           </div>
         </article>
       </div>
@@ -260,7 +260,7 @@
       <div class="faq reveal">
         <details>
           <summary>When can I book?</summary>
-          <p>Our first cabins open in Sagana in early 2027, with Naro Moru following mid-year. Join the waitlist and you'll get first pick of dates before bookings open to everyone.</p>
+          <p>Our first cabins open in Sagana in early 2027, with Naro Moru following mid-year. You can <a href="/book/">request your dates</a> now and we'll confirm by email. There's nothing to pay yet. Not sure when you're free? <a href="#waitlist">Join the waitlist</a> and we'll tell you when bookings open to everyone.</p>
         </details>
         <details>
           <summary>Where exactly are the cabins?</summary>
@@ -296,7 +296,8 @@
       <div class="reveal">
         <span class="eyebrow">Early access</span>
         <h2>Be first on the deck.</h2>
-        <p class="lede">Bookings open soon. Join the waitlist for first pick of opening dates and a founding-guest rate.</p>
+        <p class="lede">No dates in mind yet? Join the waitlist for first pick of opening dates and a founding-guest rate.</p>
+        <p>Know when you'd like to come? <a href="/book/">Request your dates</a> instead.</p>
       </div>
       <form class="form reveal" name="waitlist" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="waitlist">
@@ -308,7 +309,7 @@
         <div class="form__row">
           <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
           <label>Which cabin?
-            <select name="cabin" data-cabin-select>
+            <select name="cabin">
               <option value="Not sure yet">Not sure yet</option>
               <option value="Basic">The Basic</option>
               <option value="Premium">The Premium</option>
@@ -350,6 +351,7 @@
         <ul>
           <li><a href="/#cabins">Cabins</a></li>
           <li><a href="/#places">Places</a></li>
+          <li><a href="/book/">Request dates</a></li>
           <li><a href="/#waitlist">Waitlist</a></li>
         </ul>
       </div>

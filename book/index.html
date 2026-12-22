@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request your dates · Tũra Cabins</title>
+  <meta name="description" content="Choose a Tũra cabin and your dates in Sagana or Naro Moru, see the total, and send a request. Nothing to pay now.">
+  <meta property="og:title" content="Tũra Cabins · Designed for real rest">
+  <meta property="og:description" content="Off-grid cabins in Sagana & Naro Moru, Kenya. 2–4 hours from Nairobi.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1d2a21">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/booking.css">
+</head>
+<body>
+
+<header class="site-header" data-header>
+  <nav class="wrap nav" aria-label="Main">
+    <a href="/" class="logo" aria-label="Tũra Cabins home">TŨRA<small>CABINS</small></a>
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" data-nav-toggle><span></span><span></span><span></span></button>
+    <ul class="nav__links" data-nav>
+      <li><a href="/#cabins">Cabins</a></li>
+      <li><a href="/#places">Places</a></li>
+      <li><a href="/#why">Why switch off</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/host/">Host your land</a></li>
+      <li><a href="/rest/">Tũra Rest</a></li>
+      <li><a href="/book/" class="btn">Request dates</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Request your dates.</h1>
+      <p class="lede">Pick a cabin and the nights you'd like. We'll check they're free and confirm by email. There's nothing to pay now.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <form class="form booking" name="date-request" method="POST" action="/book/sent/" data-netlify="true" netlify-honeypot="bot-field" data-booking>
+        <input type="hidden" name="form-name" value="date-request">
+        <input type="hidden" name="nights" data-field-nights>
+        <input type="hidden" name="estimated-total" data-field-total>
+        <p class="hidden"><label>Don't fill this out <input name="bot-field"></label></p>
+        <div class="booking__fields">
+          <div class="form__row">
+            <label>Cabin
+              <select name="cabin" required>
+                <option value="Basic">The Basic</option>
+                <option value="Premium">The Premium</option>
+              </select>
+            </label>
+            <label>Place
+              <select name="place" required>
+                <option>Sagana</option>
+                <option>Naro Moru</option>
+              </select>
+            </label>
+          </div>
+          <div class="form__row">
+            <label>Check-in<input type="date" name="check-in" required></label>
+            <label>Check-out<input type="date" name="check-out" required></label>
+          </div>
+          <p class="booking__hint" data-hint>Two-night minimum.</p>
+        </div>
+        <aside class="booking__summary" aria-live="polite">
+          <h2>Your stay</h2>
+          <p data-empty>Choose your dates to see the total.</p>
+          <div data-quote hidden>
+            <p class="booking__stay" data-stay></p>
+            <dl data-lines></dl>
+            <p class="booking__total"><span>Estimated total</span> <strong data-total></strong></p>
+          </div>
+          <p class="note">Nights from Monday to Thursday are 30% off. Your dates aren't booked until we confirm them.</p>
+        </aside>
+        <div class="booking__fields">
+          <div class="form__row">
+            <label>Name<input type="text" name="name" autocomplete="name" required></label>
+            <label>Guests
+              <select name="guests">
+                <option>1</option>
+                <option selected>2</option>
+                <option>More than 2</option>
+              </select>
+            </label>
+          </div>
+          <div class="form__row">
+            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+            <label>Phone or WhatsApp (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+          </div>
+          <label>Anything we should know? (optional)<textarea name="note" rows="3"></textarea></label>
+          <button type="submit" class="btn">Send request</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a href="/" class="logo">TŨRA<small>CABINS</small></a>
+        <p>Off-grid cabins designed for real rest.<br>Sagana &amp; Naro Moru, Kenya.</p>
+      </div>
+      <div>
+        <h4>Stay</h4>
+        <ul>
+          <li><a href="/#cabins">Cabins</a></li>
+          <li><a href="/#places">Places</a></li>
+          <li><a href="/book/">Request dates</a></li>
+          <li><a href="/#waitlist">Waitlist</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Partner</h4>
+        <ul>
+          <li><a href="/host/">Host your land</a></li>
+          <li><a href="/rest/">Tũra Rest for hosts &amp; resorts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Say hello</h4>
+        <ul>
+          <li><a href="mailto:hello@turacabins.com">hello@turacabins.com</a></li>
+          <li><a href="https://instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span data-year>2026</span> Tũra Cabins</span>
+      <span>Made in Kenya</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/booking.js" defer></script>
+</body>
+</html>
