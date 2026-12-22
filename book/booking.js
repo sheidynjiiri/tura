@@ -2,7 +2,7 @@
 (function () {
   // Change prices and opening dates here.
   var RATES = { Basic: 14000, Premium: 18000 }; // KES per night
-  var OPENS = { 'Sagana': '2027-02-01', 'Naro Moru': '2027-06-01' }; // earliest check-in
+  var OPENS = { 'Sagana': '2027-02-01', 'Naro Moru': '2027-12-01' }; // earliest check-in
   var MIN_NIGHTS = 2;
   var MIDWEEK_DISCOUNT = 0.3;
   var MIDWEEK_DAYS = [1, 2, 3, 4]; // nights of Monday to Thursday

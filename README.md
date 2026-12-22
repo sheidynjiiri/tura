@@ -35,7 +35,7 @@ Submissions appear in the Netlify dashboard under **Forms**, where you can also 
 
 ## Date requests
 
-Nightly rates, the midweek discount, the two-night minimum and the earliest check-in for each place are set at the top of `assets/js/booking.js`.
+Nightly rates, the midweek discount, the two-night minimum and the earliest check-in for each place are set at the top of `book/booking.js`.
 The rates also appear in the cabin cards in `index.html`, so change both together.
 Requests don't check availability or take payment: confirm each one with the guest by email.
 
