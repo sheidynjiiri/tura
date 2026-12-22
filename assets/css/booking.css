@@ -1,0 +1,30 @@
+/* Date request page (/book/) */
+.booking { gap: 28px; }
+.booking__fields { display: grid; gap: 16px; }
+@media (min-width: 861px) {
+  .booking {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 16px clamp(32px, 5vw, 72px);
+    align-items: start;
+  }
+  .booking__fields { grid-column: 1; }
+  .booking__summary { grid-column: 2; grid-row: 1 / span 2; position: sticky; top: 100px; }
+}
+.booking input[type="date"] { min-width: 0; min-height: 3.1em; }
+.booking__hint { margin: 0; font-size: 0.9rem; color: var(--muted); }
+.booking__summary { padding: 28px; background: var(--sand); border-radius: var(--radius); }
+.booking__summary h2 { font-size: 1.8rem; }
+.booking__summary dl { margin: 0; }
+.booking__summary dl div,
+.booking__total {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+.booking__summary dd { margin: 0; white-space: nowrap; }
+.booking__total { align-items: baseline; }
+.booking__total strong { font-family: var(--serif); font-size: 1.7rem; font-weight: 400; white-space: nowrap; }

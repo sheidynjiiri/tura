@@ -7,6 +7,8 @@ Static site for Tũra Cabins: plain HTML, CSS and a little JavaScript. No build 
 | Path | File |
 | --- | --- |
 | `/` | `index.html` (guests: cabins, places, FAQ, waitlist) |
+| `/book/` | `book/index.html` (guests request dates and see an estimated total) |
+| `/book/sent/` | `book/sent/index.html` (shown after a date request is sent) |
 | `/host/` | `host/index.html` (landowner partnership) |
 | `/rest/` | `rest/index.html` (Tũra Rest: rest units for Airbnb hosts, resorts and lodges) |
 | `/thanks/` | `thanks/index.html` (shown after a form is sent) |
@@ -28,8 +30,14 @@ python3 -m http.server 8000
 
 ## Forms
 
-The waitlist form (home page), the landowner form (`/host/`) and the Tũra Rest partner form (`/rest/`, form name `rest-partner`) use [Netlify Forms](https://docs.netlify.com/forms/setup/).
+The date request form (`/book/`, form name `date-request`), the waitlist form (home page), the landowner form (`/host/`) and the Tũra Rest partner form (`/rest/`, form name `rest-partner`) use [Netlify Forms](https://docs.netlify.com/forms/setup/).
 Submissions appear in the Netlify dashboard under **Forms**, where you can also set up email notifications.
+
+## Date requests
+
+Nightly rates, the midweek discount, the two-night minimum and the earliest check-in for each place are set at the top of `book/booking.js`.
+The rates also appear in the cabin cards in `index.html`, so change both together.
+Requests don't check availability or take payment: confirm each one with the guest by email.
 
 ## Deploying
 

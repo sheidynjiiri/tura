@@ -23,14 +23,6 @@
     });
   }
 
-  // Preselect the cabin in the waitlist form when a "Request" button is clicked
-  var select = document.querySelector('[data-cabin-select]');
-  document.querySelectorAll('[data-cabin]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      if (select) select.value = btn.getAttribute('data-cabin');
-    });
-  });
-
   // Fade sections in as they scroll into view
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
