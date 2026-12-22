@@ -40,6 +40,8 @@ The rates also appear in the cabin cards in `index.html`, so change both togethe
 A cabin with no opening date at a place can't be requested there. When one opens, also update the cabin and place cards and the FAQ in `index.html`.
 Requests don't hold dates or take payment: confirm each one with the guest by email.
 
+The midweek discount is off for now. To bring it back, set `MIDWEEK_DISCOUNT` in `book/booking.js` (0.3 is 30% off) and mention it in the notes under the cabin cards in `index.html` and under the total in `book/index.html`.
+
 ## Availability
 
 The request page shows which nights are booked, read from one private Google Calendar per cabin by `netlify/functions/availability.mjs`. Guests see dates only, never event titles.
